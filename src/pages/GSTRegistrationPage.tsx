@@ -1,7 +1,7 @@
 import { PageHero } from '@/sections/PageHero';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { CheckCircle2, ArrowRight, Building2, UserCheck, Scale, Landmark } from 'lucide-react';
+import { Building2, UserCheck, Landmark } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export function GSTRegistrationPage() {

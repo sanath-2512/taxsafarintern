@@ -1,6 +1,5 @@
 import { PageHero } from '@/sections/PageHero';
-import { Card, CardContent } from '@/components/ui/card';
-import { Award, Target, Users, Heart, ArrowRight } from 'lucide-react';
+import { Award, Target, Users, Heart } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 
